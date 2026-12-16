@@ -1,0 +1,23 @@
+{
+  "name": "svami",
+  "version": "1.0.2",
+  "description": "Verified luxury hotel, yacht, and train knowledge base with permanent Agentic IDs (AI-XXXXXX) and 4-GDS crosswalks (Sabre, Amadeus, Galileo/Apollo, Worldspan).",
+  "author": {
+    "name": "SVAMI (3TA Tourism Management Ltd.)",
+    "email": "cservice@mytour.travel",
+    "url": "https://mytour.travel"
+  },
+  "homepage": "https://mytour.travel/aid",
+  "license": "MIT",
+  "keywords": [
+    "svami",
+    "luxury-hotels",
+    "agentic-id",
+    "gds",
+    "sabre",
+    "amadeus",
+    "travel",
+    "hospitality",
+    "mcp"
+  ]
+}

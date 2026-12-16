@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "svami": {
+      "type": "http",
+      "url": "https://mytour.travel/mcp/pro"
+    }
+  }
+}
